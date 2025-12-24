@@ -1,0 +1,28 @@
+# Java compiled files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Build
+target/
+build/
+out/
+
+# Misc
+.cache/
+.temp/
+*.tmp
